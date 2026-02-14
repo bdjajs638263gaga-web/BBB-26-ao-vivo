@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBB 26 - Assistir Ao Vivo</title>
+    <style>
+        /* Estilização Geral */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: radial-gradient(circle, #1a1a2e 0%, #0f0f1a 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Container Principal */
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        /* Título com ícone de "Ao Vivo" */
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .live-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #ff0000;
+            border-radius: 50%;
+            margin-right: 10px;
+            box-shadow: 0 0 10px #ff0000;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        /* Botão Estilizado */
+        .btn-link {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff8c00, #ff4500);
+            color: white;
+            padding: 18px 35px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(255, 69, 0, 0.4);
+            text-transform: uppercase;
+        }
+
+        .btn-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 69, 0, 0.6);
+            filter: brightness(1.1);
+        }
+
+        .btn-link:active {
+            transform: translateY(1px);
+        }
+
+        /* Rodapé visual */
+        .footer-note {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>
+            <span class="live-indicator"></span>
+            BBB 26
+        </h1>
+        <p>Acompanhe a casa mais vigiada do Brasil ao vivo 24 horas por dia.</p>
+
+        <a href="https://bbbaovivo.cam/bbb26-aovivo/" class="btn-link">
+            BBB Ao Vivo Aqui
+        </a>
+
+        <div class="footer-note">
+            Transmissão HD via satélite habilitada.
+        </div>
+    </div>
+
+</body>
+</html>
